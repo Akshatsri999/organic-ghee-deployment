@@ -1,0 +1,11 @@
+image:
+  repository: akshatsri999/organic-ghee
+  tag: latest
+replicaCount: 2
+service:
+  type: NodePort
+  port: 3000
+  nodePort: 30080
+ingress:
+  enabled: true
+  host: organic-ghee.local
